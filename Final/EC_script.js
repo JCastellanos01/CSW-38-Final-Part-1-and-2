@@ -5,6 +5,7 @@ function updateClock() {
 }
 
 updateClock();
+setInterval(updateClock, 1000);
 
 const canvas = document.getElementById("ball");
 const ctx = canvas.getContext("2d");
