@@ -25,8 +25,8 @@ function ballLoop() {
     ctx.fill();
     ctx.closePath();
 
-    ballX += ballX;
-    ballY += ballY;
+    ballX += dx;
+    ballY += dy;
 
     if (ballX + radius > canvas.width || ballX - radius < 0) {
         dx *= -1;
